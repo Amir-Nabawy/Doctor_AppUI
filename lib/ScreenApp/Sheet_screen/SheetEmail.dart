@@ -3,9 +3,14 @@ import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/Sing_Data.dart';
 import 'package:flutter_application_1/ScreenApp/Sheet_screen/SheetCode.dart';
 
-class SheetEmail extends StatelessWidget {
-   SheetEmail({super.key});
+class SheetEmail extends StatefulWidget {
+   const SheetEmail({super.key});
 
+  @override
+  State<SheetEmail> createState() => _SheetEmailState();
+}
+
+class _SheetEmailState extends State<SheetEmail> {
   final formkey = GlobalKey<FormState>();
 
   @override

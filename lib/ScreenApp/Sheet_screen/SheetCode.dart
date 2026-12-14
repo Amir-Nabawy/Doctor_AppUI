@@ -3,9 +3,16 @@ import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/onbox.dart';
 import 'package:flutter_application_1/ScreenApp/Sheet_screen/NewPassword.dart';
 
-class SheetCode extends StatelessWidget {
-  SheetCode({super.key});
+class SheetCode extends StatefulWidget {
+  const SheetCode({super.key});
+
+  @override
+  State<SheetCode> createState() => _SheetCodeState();
+}
+
+class _SheetCodeState extends State<SheetCode> {
   final formkey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return SizedBox(

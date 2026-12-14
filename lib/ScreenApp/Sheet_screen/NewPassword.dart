@@ -3,9 +3,16 @@ import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/passwor.dart';
 import 'package:flutter_application_1/ScreenApp/Signin.dart';
 
-class NewPassword extends StatelessWidget {
-  NewPassword({super.key});
+class NewPassword extends StatefulWidget {
+ const  NewPassword({super.key});
+
+  @override
+  State<NewPassword> createState() => _NewPasswordState();
+}
+
+class _NewPasswordState extends State<NewPassword> {
   final formkey = GlobalKey<FormState>();
+
   @override
   Widget build(BuildContext context) {
     return SizedBox(
