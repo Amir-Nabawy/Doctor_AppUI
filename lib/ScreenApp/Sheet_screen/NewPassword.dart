@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/passwor.dart';
+import 'package:flutter_application_1/Custom_widget/validators.dart';
 import 'package:flutter_application_1/ScreenApp/Signin.dart';
 
 class NewPassword extends StatefulWidget {
@@ -46,9 +47,9 @@ class _NewPasswordState extends State<NewPassword> {
                 style: TextStyle(fontSize: 14, color: Color(0xff5A88C6)),
               ),
               SizedBox(height: 27),
-              PassWord(text: "New Password"),
+              PassWord(text: "New Password" ,validator: validateLength,),
               SizedBox(height: 18),
-              PassWord(text: "Re-enter Password"),
+              PassWord(text: "Re-enter Password"  , validator: validateLength,),
               SizedBox(height: 35),
               InkWell(
                 onTap: () {

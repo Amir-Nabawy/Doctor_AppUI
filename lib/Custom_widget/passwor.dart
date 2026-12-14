@@ -1,11 +1,15 @@
 import 'package:flutter/material.dart';
 
 class PassWord extends StatelessWidget {
-  const new({super.key, required this.text});
+  const PassWord({super.key, required this.text, required this.validator});
+
   final String text;
+  final String? Function(String?) validator;
+
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      validator: validator,
       obscureText: true,
       cursorColor: Color(0xff858585),
 
@@ -36,16 +40,7 @@ class PassWord extends StatelessWidget {
           child: Icon(Icons.visibility_off_outlined, color: Color(0xff5A88C6)),
         ),
       ),
-      validator: (value) {
-        if (value == null || value.isEmpty) {
-          return "Please enter your password";
-        }
-        if (value.length < 8 || value.length > 25) {
-          return "Please enter a value between 8 and 25 characters";
-        }
-
-        return null;
-      },
+      
     );
   }
 }

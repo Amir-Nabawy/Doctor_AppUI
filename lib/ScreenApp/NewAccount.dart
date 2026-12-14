@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/Sing_Data.dart';
 import 'package:flutter_application_1/Custom_widget/passwor.dart';
+import 'package:flutter_application_1/Custom_widget/validators.dart';
 import 'package:flutter_application_1/ScreenApp/BottomNavBar.dart';
 
 class NewAccount extends StatelessWidget {
@@ -42,7 +43,7 @@ class NewAccount extends StatelessWidget {
                     ),
                   ),
                   SizedBox(height: 15),
-                  SingData(text: "Enter Your Full Name"),
+                  SingData(text: "Enter Your Full Name" ,validator: valuedatename ),
 
                   SizedBox(height: 15),
 
@@ -55,7 +56,7 @@ class NewAccount extends StatelessWidget {
                     ),
                   ),
                   SizedBox(height: 15),
-                  PassWord(text: "Enter Your Password"),
+                  PassWord(text: "Enter Your Password" ,validator: validateLength,),
                   SizedBox(height: 15),
                   Text(
                     "Email",
@@ -66,7 +67,7 @@ class NewAccount extends StatelessWidget {
                     ),
                   ),
                   SizedBox(height: 15),
-                  SingData(text: "Enter Your Email"),
+                  SingData(text: "Enter Your Email" , validator: validateEmail,),
                   SizedBox(height: 15),
                   Text(
                     "Mobile Number",

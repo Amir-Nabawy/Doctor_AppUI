@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 
 class SingData extends StatelessWidget {
-  const SingData({super.key, required this.text});
+  const SingData({super.key, required this.text, required this.validator});
   final String text;
+  final String? Function(String?) validator;
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      validator : validator ,
       cursorColor: Color(0xff858585),
 
       decoration: InputDecoration(
@@ -31,16 +33,8 @@ class SingData extends StatelessWidget {
         hintStyle: TextStyle(color: Color(0xff858585), fontSize: 18),
       ),
 
-      validator: (value) {
-        if (value == null || value.isEmpty) {
-          return "Please enter a valid value";
-        }
-        if (value.length < 8 || value.length > 25) {
-          return "Please enter a value between 8 and 25 characters";
-        }
-
-        return null;
-      },
+      
     );
   }
 }
+

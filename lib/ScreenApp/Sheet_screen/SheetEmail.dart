@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/Sing_Data.dart';
+import 'package:flutter_application_1/Custom_widget/validators.dart';
 import 'package:flutter_application_1/ScreenApp/Sheet_screen/SheetCode.dart';
 
 class SheetEmail extends StatefulWidget {
@@ -46,7 +47,7 @@ class _SheetEmailState extends State<SheetEmail> {
                 style: TextStyle(fontSize: 14, color: Color(0xff5A88C6)),
               ),
               SizedBox(height: 36),
-              SingData(text: 'Email'),
+              SingData(text: 'Email' , validator: validateEmail,),
               SizedBox(height: 30),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 25.0),

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_application_1/Custom_widget/AppButtom.dart';
 import 'package:flutter_application_1/Custom_widget/Sing_Data.dart';
 import 'package:flutter_application_1/Custom_widget/passwor.dart';
+import 'package:flutter_application_1/Custom_widget/validators.dart';
 import 'package:flutter_application_1/ScreenApp/BottomNavBar.dart';
 import 'package:flutter_application_1/ScreenApp/NewAccount.dart';
 import 'package:flutter_application_1/ScreenApp/Sheet_screen/SheetEmail.dart';
@@ -59,7 +60,7 @@ class Signin extends StatelessWidget {
                   ),
                   SizedBox(height: 18),
 
-                  SingData(text: "Enter Your Email"),
+                  SingData(text: "Enter Your Email" , validator: validateEmail),
                   SizedBox(height: 25),
                   Text(
                     "Password",
@@ -71,7 +72,7 @@ class Signin extends StatelessWidget {
                   ),
                   SizedBox(height: 18),
 
-                  PassWord(text: "Enter Your Password"),
+                  PassWord(text: "Enter Your Password" , validator: validateLength,),
                   SizedBox(height: 14),
                   Align(
                     alignment: Alignment.bottomRight,
